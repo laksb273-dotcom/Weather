@@ -1,0 +1,6 @@
+{
+  "name": "Skyline Weather",
+  "description": "A clean, beginner-friendly React weather app with live city search, Celsius temperature, weather conditions, humidity, and wind speed.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
